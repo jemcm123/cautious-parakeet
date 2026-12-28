@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title> LateBox4 </title>
+	<link id="mainStyleSheet" rel="stylesheet" href="../CSS-files/DayBloom.css" type="text/css" />
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+
+<body> 
+
+    <div class = "CenterContainer">
+		<div><a href="/"><- Back</a></div>
+		<div class="ContentTitle">LateBox4</div>
+		<div class="ContentDate">12/28/2026</div>
+		<img src="Photos/LateBoxArch.png" class="ContentMainImg">
+			
+		
+		<div class="ContentText">
+			<h2>The Project:</h2> <br>
+
+			The LateBox4 is a Harvard-style 4-bit CPU with 128 bytes of RAM and 16 registers. It is able to address a 
+			total of 1024 instructions with 19 assembly commands and room for more later. It is able to achieve 128 bytes 
+			of RAM by dedicating the 15 and 14 registers as the pointer for the memory location. This is, coincidentally, 
+			how the Intel 4004 handles memory locations since having the memory location come out of the ALU, like a normal 
+			processor, would limit the memory size to only 16 locations, which is basically unusable. <br><br>
+
+			The LateBox’s only program so far is a Fibonacci sequence that can handle 8-bit large numbers. It is able to 
+			handle calculating double the bits by detecting an overflow when calculating the lower 4 bits. It then goes to 
+			calculate the higher 4 bits, and if an overflow was detected, it then adds one to the resulting number. After the 
+			calculations are done, the resulting numbers are then saved to both a software-defined space in the registers and 
+			to memory. This allows for the calculation of 13 of the Fibonacci sequence numbers; however, my program does skip 
+			0 and 1. If I were to redesign this program, I might make it utilize fewer of the built-in registers to gain more 
+			experience with memory management. <br> <br>
+
+		</div>
+
+​		<div class="ContentGrid">
+			<div class="ContentGrid-Child">
+				<a href="Photos/LateBoxAssembly.png">
+				<img src="Photos/LateBoxAssembly.png" class="ContentImg"> </a>
+			</div>
+			<div class="ContentGrid-Child">
+				<a href="Photos/LateBoxFibProgram.png">
+				<img src="Photos/LateBoxFibProgram.png" class="ContentImg"> </a>
+			</div>
+		</div>
+
+		<div class="ContentText">
+			<h2>The Journey:</h2><br>
+
+			This is a project I have been dreaming about for years. After my first computer architecture class, I was excited 
+			to build my own CPU. But it wasn't until MattBatWings on YouTube gave a very detailed and entertaining tutorial on 
+			how his own Minecraft 8-bit CPU functioned that I would start my own design. <br> <br>
+
+			Minecraft, unsurprisingly, is not built to simulate computer architecture. It is through its complex redstone system 
+			that it has been able to support such projects. However, for these projects to not only be fully possible but 
+			manageable to construct takes tools and game mods that I am not familiar with. On top of this, building such a project 
+			in Minecraft, one block at a time, would take a considerable amount of both time and devotion, both of which, as an 
+			engineering student, I did not have much left of after assignments. This led me to look for other tools. There were a 
+			few logic simulator games that looked promising, such as Digital Logic Sim and Virtual Circuit Board. Digital Logic 
+			Sim was fun and intuitive, but had limitations that had me move from following the 8-bit CPU tutorial made by Matt, and 
+			moving over to a more custom 4-bit architecture. Virtual Circuit Board is a fun and visually appealing logic simulator 
+			but has a large learning curve that would add yet another roadblock to a project I was already struggling to finish. 
+			This led me to find Logisim Evo. It had what I found to be a very intuitive interface that helped me redesign what I 
+			had taken a week to make in DLS in a mere day. From here, my progress on the project got sparse. But during the 2 years 
+			that my design was awaiting completion, my mind never stopped thinking and fantasizing about what all I could add to it. 
+			Eventually I was able to make a push to finish it out, and now I have a project I can display on GitHub. <br> <br>
+
+​		 </div>
+
+		<div class="ContentText">
+			<h2>Continuation</h2> <br> 
+
+			I have a lot of stretch goals for this project. Initially, I would want to add proper I/O so I can display the results of 
+			programs without having to read hex from the memory. I plan to implement this by using my Tardy Bus protocol. The idea 
+			behind this protocol is to allow for memory-mapped I/O that does not need to allocate a large chunk of memory. It uses 8 
+			bits of memory and can address 4 devices. Sticking true to the name, this protocol would be slow, as the flow of traffic 
+			is handled exclusively by the CPU and the data bandwidth is exceedingly small. A peripheral can only give or receive data 
+			if the CPU allows it. Everything would be handled via polling. Once this system is set up, I plan to run a small game of 
+			“Conway’s Game of Life” on my CPU. I plan to eventually add inputs and the ability to add external storage. <br> <br>
+		</div>
+			
+		<a href="Photos/TardyBus.png">
+		<img src="Photos/TardyBus.png" class="ContentImg"> </a> <br> <br>
+			
+		<div class="ContentText">
+​			 Further goals would be implementing pipelining and threading. <br> <br>
+			
+			I plan to eventually make an 8-bit CPU; however, I plan to do more research to make a much more advanced and capable processor. <br> <br>
+		</div>
+		
+		<br><br>
+
+		<div class="ContentText">
+			<h2>Sources / Links</h2> <br>
+			- <a href="https://github.com/jemcm123/LateBox4-V1"> LateBox4 GitHub</a> <br>
+			- <a href = "https://youtube.com/playlist?list=PL5LiOvrbVo8nPTtdXAdSmDWzu85zzdgRT"> MattBattWings CPU Video Series </a> <br>
+			- <a href="https://sebastian.itch.io/digital-logic-sim"> Digital Logic Sim Game </a> <br>
+
+	
+
+		</div>
+	</div>
+
+
+</body>
+</html>
